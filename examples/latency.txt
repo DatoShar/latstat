@@ -1,0 +1,21 @@
+# Synthetic request latencies in milliseconds.
+18
+20
+22
+19
+25
+30
+23
+26
+28
+31
+29
+21
+17
+20
+19
+24
+35
+43
+120
+240
